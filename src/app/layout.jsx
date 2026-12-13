@@ -15,6 +15,12 @@ const geistMono = Geist_Mono({
 export const metadata = {
     title: "ZARYA | Потерянная душа: возвращение к себе",
     description: "Потерянная душа: возвращение к себе",
+    openGraph: {
+        title: "ZARYA | Потерянная душа: возвращение к себе",
+        description: "Потерянная душа: возвращение к себе",
+        locale: "ru_RU",
+        type: "website",
+    },
 };
 
 export default function RootLayout({children}) {
